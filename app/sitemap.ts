@@ -1,0 +1,2 @@
+export const dynamic = "force-static";
+import type {MetadataRoute} from 'next';export default function sitemap():MetadataRoute.Sitemap{const root='https://nredify.com';return ['/','/about/','/academics/','/campus-life/','/reviews/','/admissions-contact/'].map(path=>({url:root+path,changeFrequency:'monthly' as const,priority:path==='/'?1:.7}))}

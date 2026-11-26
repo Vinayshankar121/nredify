@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+.env*
+tsconfig.tsbuildinfo
+.buildcheck
+
+# Student photos not cleared for public use (see PHOTO_PERMISSION.md)
+assets/pending-photo-review/

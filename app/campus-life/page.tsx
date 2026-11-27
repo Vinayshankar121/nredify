@@ -14,7 +14,7 @@ const fromMoment=(moment:(typeof moments)[keyof typeof moments],category:string)
 
 const gallery:GalleryItem[]=[
   fromMoment(moments.mythologyStage,'Celebrations'),
-  {src:'/images/nellore-campus-exterior.webp',category:'Facilities',title:'Our Balaji Nagar campus',alt:'Exterior view of NR Edify Kids school in Balaji Nagar, Nellore'},
+  {src:'/images/campus-hero-colourful.webp',category:'Facilities',title:'Our Balaji Nagar campus',alt:'Exterior view of NR Edify Kids school in Balaji Nagar, Nellore'},
   fromMoment(moments.playArea,'Play & discovery'),
   fromMoment(moments.umbrellaDance,'Celebrations'),
   {src:'/images/colorful-classroom.jpeg',category:'Facilities',title:'A colourful classroom',alt:'Bright classroom with painted nature murals, hanging decorations and small colourful chairs'},
@@ -29,7 +29,7 @@ const gallery:GalleryItem[]=[
   fromMoment(moments.villageDrama,'Celebrations'),
 ];
 const features=[
-  {src:'/images/nellore-campus-exterior.webp',alt:'Exterior view of NR Edify Kids school in Balaji Nagar, Nellore',title:'The Nellore campus',copy:'A welcoming school entrance in Balaji Nagar.'},
+  {src:'/images/campus-hero-colourful.webp',alt:'Exterior view of NR Edify Kids school in Balaji Nagar, Nellore',title:'The Nellore campus',copy:'A welcoming school entrance in Balaji Nagar.'},
   {src:moments.playArea.src,alt:moments.playArea.alt,title:'Play area',copy:'Ride-ons, a ball pool and plenty of room for active play.'},
   {src:'/images/colorful-classroom.jpeg',alt:'Bright classroom with painted nature murals, hanging decorations and small colourful chairs',title:'A colourful classroom',copy:'A cheerful classroom with murals, decorations and seating for little learners.'},
   {src:'/images/playroom.webp',alt:'Colourful indoor play and learning room prepared for young learners',title:'Indoor playroom',copy:'A colourful indoor environment for play and discovery.'},

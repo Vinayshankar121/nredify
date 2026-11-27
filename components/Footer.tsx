@@ -17,7 +17,7 @@ export default function Footer(){
         <Link href="/" aria-label="NR Edify home" className="footer-logo inline-block">
           <Image src="/images/brand-nr-edify-light.webp" alt="NR Edify logo" width={705} height={630} className="h-24 w-auto"/>
         </Link>
-        <p className="mt-4 text-sm text-white/60">Noble Responsibility</p>
+        <p className="mt-4 text-sm text-white/60">Noble Responsibility · <span className="text-orange-300">Learn today. Lead tomorrow.</span></p>
         <p className="mt-4 max-w-xs text-sm leading-7 text-white/75">Two learning journeys, one shared commitment to curiosity, character and confident futures.</p>
         <div className="mt-6 flex items-center gap-3">
           <Link href="/academics/#edify-kids" className="footer-brand" aria-label="Edify Kids"><Image src="/images/brand-edify-kids.webp" alt="Edify Kids logo" width={1424} height={749} className="h-10 w-auto"/></Link>

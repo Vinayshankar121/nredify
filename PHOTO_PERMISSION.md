@@ -27,4 +27,4 @@ These supplied images stay in `assets/pending-photo-review/` and are not served.
 
 ## School-supplied non-student images
 
-The principal portrait (`public/images/principal-sunethika-varma.webp`), the campus exterior (`public/images/nellore-campus-exterior.webp`) and the empty classroom photo (`public/images/colorful-classroom.jpeg`) are used on the website.
+The principal portrait (`public/images/principal-sunethika-varma.webp`), the main building image (`public/images/campus-hero-colourful.webp`) and the empty classroom photo (`public/images/colorful-classroom.jpeg`) are used on the website. The older campus exterior photo (`public/images/nellore-campus-exterior.webp`) is no longer used.

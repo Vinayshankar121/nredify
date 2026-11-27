@@ -50,8 +50,30 @@ export default function Motion(){
         // Small chips / list items pop in one after another.
         gsap.utils.toArray<HTMLElement>('[data-stagger]').forEach(group=>{
           gsap.fromTo(group.children,{y:18,scale:.85,autoAlpha:0},{
-            y:0,scale:1,autoAlpha:1,duration:.5,stagger:.07,ease:'back.out(1.8)',immediateRender:false,
+            y:0,scale:1,autoAlpha:1,duration:.5,stagger:.07,ease:'back.out(1.8)',immediateRender:false,clearProps:'transform',
             scrollTrigger:{trigger:group,start:'top 92%',once:true},
+          });
+        });
+
+        // Numbers count up to their final value (the static HTML already shows the final value).
+        gsap.utils.toArray<HTMLElement>('[data-count]').forEach(element=>{
+          const target=Number(element.dataset.count);
+          const from=Number(element.dataset.countFrom??0);
+          if(!Number.isFinite(target))return;
+          const counter={value:from};
+          element.textContent=String(from);
+          gsap.to(counter,{value:target,duration:1.8,ease:'power2.out',
+            scrollTrigger:{trigger:element,start:'top 92%',once:true},
+            onUpdate:()=>{element.textContent=String(Math.round(counter.value));},
+          });
+        });
+
+        // Timeline line fills as the reader scrolls through it; dots pop as they're reached.
+        gsap.utils.toArray<HTMLElement>('[data-timeline]').forEach(timeline=>{
+          const fill=timeline.querySelector<HTMLElement>('.timeline-line-fill');
+          if(fill)gsap.fromTo(fill,{scaleY:0},{scaleY:1,ease:'none',scrollTrigger:{trigger:timeline,start:'top 70%',end:'bottom 60%',scrub:.6}});
+          timeline.querySelectorAll<HTMLElement>('.timeline-dot').forEach(dot=>{
+            gsap.fromTo(dot,{scale:0},{scale:1,duration:.6,ease:'back.out(2.5)',scrollTrigger:{trigger:dot,start:'top 72%',once:true}});
           });
         });
 
